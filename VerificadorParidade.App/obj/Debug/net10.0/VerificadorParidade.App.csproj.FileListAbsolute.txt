@@ -1,0 +1,14 @@
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\bin\Debug\net10.0\VerificadorParidade.App.exe
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\bin\Debug\net10.0\VerificadorParidade.App.deps.json
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\bin\Debug\net10.0\VerificadorParidade.App.runtimeconfig.json
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\bin\Debug\net10.0\VerificadorParidade.App.dll
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\bin\Debug\net10.0\VerificadorParidade.App.pdb
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\VerificadorParidade.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\VerificadorParidade.App.AssemblyInfoInputs.cache
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\VerificadorParidade.App.AssemblyInfo.cs
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\VerificadorParidade.App.csproj.CoreCompileInputs.cache
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\VerificadorParidade.App.dll
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\refint\VerificadorParidade.App.dll
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\VerificadorParidade.App.pdb
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\VerificadorParidade.App.genruntimeconfig.cache
+C:\Users\panda\Desktop\Nova pasta\VerificadorParidade\VerificadorParidade.App\obj\Debug\net10.0\ref\VerificadorParidade.App.dll
